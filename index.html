@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APPLE MAX — Rasmiy smartfonlar va aksessuarlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="logo.jpg">
+</head>
+<body>
+
+  <header class="yuqori-panel">
+    <div class="asosiy-konteyner panel-ichki">
+      <a href="#bosh-sahifa" class="brend-logotipi">
+        <i class="fa-brands fa-apple"></i>
+        <span>APPLE MAX</span>
+      </a>
+
+      <nav class="asosiy-menyu" id="asosiyMenyu">
+        <ul class="menyu-royxati">
+          <li><a href="#bosh-sahifa" class="menyu-havolasi faol-havola">Bosh sahifa</a></li>
+          <li><a href="#telefonlar" class="menyu-havolasi">Telefonlar</a></li>
+          <li><a href="#aksessuarlar" class="menyu-havolasi">Aksessuarlar</a></li>
+          <li><a href="#biz-haqimizda" class="menyu-havolasi">Biz haqimizda</a></li>
+          <li><a href="#aloqa" class="menyu-havolasi">Aloqa</a></li>
+        </ul>
+      </nav>
+
+      <div class="panel-amallari">
+        <button class="ikonka-tugmasi" id="qidiruvOchishTugmasi" aria-label="Qidirish">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="ikonka-tugmasi savat-tugmasi" id="savatOchishTugmasi" aria-label="Savat">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="savat-soni" id="savatSoni">0</span>
+        </button>
+        <button class="mobil-menyu-tugmasi" id="mobilMenyuTugmasi" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="qidiruv-paneli" id="qidiruvPaneli">
+      <div class="asosiy-konteyner qidiruv-ichki">
+        <i class="fa-solid fa-magnifying-glass qidiruv-ikonkasi"></i>
+        <input type="text" id="qidiruvKiritish" class="qidiruv-maydoni" placeholder="Qidirish: iPhone 17 Pro Max, Galaxy S25 Ultra, AirPods...">
+        <button class="qidiruv-yopish" id="qidiruvYopishTugmasi" aria-label="Yopish">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="bosh-sahifa" id="bosh-sahifa">
+      <div class="asosiy-konteyner qahramon-tarmoq">
+        <div class="qahramon-matn">
+          <p class="yuqori-nishon">YANGI TO'PLAM 2026</p>
+          <h1 class="qahramon-sarlavha">Kelajak texnologiyasi shu yerda.</h1>
+          <p class="qahramon-tavsif">
+            Titan korpusli flagman smartfonlar, original simsiz quloqchinlar va kundalik foydalanish uchun yaratilgan aksessuarlar. Rasmiy kafolat va tezkor yetkazish.
+          </p>
+          <div class="rasm1">
+            <img class="rasm2" src="iphone 18pro max.png" alt="">
+          </div>
+          <div class="qahramon-tugmalar">
+            <a href="#telefonlar" class="asosiy-tugma">Xarid qilish</a>
+            <a href="#maxsus-takliflar" class="ikkinchi-tugma">Batafsil</a>
+          </div>
+          <div class="qahramon-korsatkichlar">
+            <div class="korsatkich-element">
+              <strong>IMEI</strong>
+              <span>Rasmiy ro'yxatdan o'tgan</span>
+            </div>
+            <div class="ajratuvchi-chiziq"></div>
+            <div class="korsatkich-element">
+              <strong>1 yil</strong>
+              <span>Kafolat xizmati</span>
+            </div>
+            <div class="ajratuvchi-chiziq"></div>
+            <div class="korsatkich-element">
+              <strong>Bepul</strong>
+              <span>Shahar bo'ylab yetkazish</span>
+            </div>
+          </div>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <section class="telefonlar-bolimi bolim-oraligi" id="telefonlar">
+      <div class="asosiy-konteyner">
+        <div class="bolim-sarlavha-qismi">
+          <div>
+            <p class="bolim-kichik-sarlavha">SMARTFONLAR</p>
+            <h2 class="bolim-asosiy-sarlavha">Mashhur telefonlar</h2>
+          </div>
+          <div class="filtr-tugmalar-guruhi" id="telefonFiltrlar">
+            <button class="filtr-tugmasi faol-filtr" data-kategoriya="barchasi">Barchasi</button>
+            <button class="filtr-tugmasi" data-kategoriya="apple">Apple</button>
+            <button class="filtr-tugmasi" data-kategoriya="samsung">Samsung</button>
+            <button class="filtr-tugmasi" data-kategoriya="xiaomi">Xiaomi</button>
+          </div>
+        </div>
+
+        <div class="mahsulotlar-tarmogi" id="telefonlarTarmogi"></div>
+      </div>
+    </section>
+
+    <section class="maxsus-takliflar bolim-oraligi" id="maxsus-takliflar">
+      <div class="asosiy-konteyner">
+        <div class="bolim-sarlavha-qismi">
+          <div>
+            <p class="bolim-kichik-sarlavha">CHEGIRMALAR</p>
+            <h2 class="bolim-asosiy-sarlavha">Maxsus takliflar</h2>
+          </div>
+        </div>
+
+        <div class="takliflar-tarmogi">
+          <div class="taklif-kartasi">
+            <div class="taklif-matn">
+              <span class="chegirma-yorligi">-15% chegirma</span>
+              <h3>iPhone 17 Pro Max + AirPods Pro</h3>
+              <p>256GB Titan korpusli smartfon va 2-avlod simsiz quloqchinlar bitta to'plamda.</p>
+              <div class="taklif-narxlar">
+                <span class="yangi-narx">18 900 000 so'm</span>
+                <span class="eski-narx">22 200 000 so'm</span>
+              </div>
+              <button class="xarid-tugmasi maxsus-xarid-tugmasi" data-id="offer-1">Savatga qo'shish</button>
+            </div>
+            <div class="taklif-rasm-qismi">
+              <img src="iphone17 pro.jpg" alt="iPhone va AirPods">
+            </div>
+          </div>
+
+          <div class="taklif-kartasi">
+            <div class="taklif-matn">
+              <span class="chegirma-yorligi">-20% chegirma</span>
+              <h3>Apple Watch Ultra 2 To'plami</h3>
+              <p>49mm Titan korpusli aqlli soat va qo'shimcha Alpine kamar bilan.</p>
+              <div class="taklif-narxlar">
+                <span class="yangi-narx">9 600 000 so'm</span>
+                <span class="eski-narx">12 000 000 so'm</span>
+              </div>
+              <button class="xarid-tugmasi maxsus-xarid-tugmasi" data-id="offer-2">Savatga qo'shish</button>
+            </div>
+            <div class="taklif-rasm-qismi">
+              <img src="apple watch.jpg" alt="Apple Watch Ultra">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aksessuarlar-bolimi bolim-oraligi" id="aksessuarlar">
+      <div class="asosiy-konteyner">
+        <div class="bolim-sarlavha-qismi">
+          <div>
+            <p class="bolim-kichik-sarlavha">QO'SHIMCHA QURILMALAR</p>
+            <h2 class="bolim-asosiy-sarlavha">Aksessuarlar</h2>
+          </div>
+          <div class="filtr-tugmalar-guruhi" id="aksessuarFiltrlar">
+            <button class="filtr-tugmasi faol-filtr" data-tur="barchasi">Barchasi</button>
+            <button class="filtr-tugmasi" data-tur="audio">AirPods</button>
+            <button class="filtr-tugmasi" data-tur="soat">Apple Watch</button>
+            <button class="filtr-tugmasi" data-tur="quvvat">Quvvatlagichlar</button>
+            <button class="filtr-tugmasi" data-tur="himoya">G'ilof va oynalar</button>
+          </div>
+        </div>
+
+        <div class="mahsulotlar-tarmogi" id="aksessuarlarTarmogi"></div>
+      </div>
+    </section>
+
+    <section class="biz-haqimizda bolim-oraligi" id="biz-haqimizda">
+      <div class="asosiy-konteyner">
+        <div class="haqimizda-tarmoq">
+          <div class="haqimizda-rasm-qismi">
+            <img src="logo.jpg" alt="APPLE MAX do'koni">
+          </div>
+
+          <div class="haqimizda-matn">
+            <p class="bolim-kichik-sarlavha">BIZ HAQIMIZDA</p>
+            <h2 class="bolim-asosiy-sarlavha">APPLE MAX — sifat va ishonchga asoslangan tanlov.</h2>
+            <p class="haqimizda-tavsif">
+              Do'konimizda faqat zavod qadog'idagi, ochilmagan va rasmiy kafolatga ega smartfon hamda aksessuarlar sotiladi. Har bir qurilma xaridordan oldin to'liq tekshiriladi va barcha boshlang'ich sozlamalar bepul amalga oshiriladi.
+            </p>
+
+            <div class="afzalliklar-royxati">
+              <div class="afzallik-elementi">
+                <span class="afzallik-raqam">01</span>
+                <div>
+                  <h4>Original mahsulotlar</h4>
+                  <p>Barcha smartfonlar rasmiy IMEI ro'yxatidan o'tgan va seriya raqami orqali tekshiriladi.</p>
+                </div>
+              </div>
+
+              <div class="afzallik-elementi">
+                <span class="afzallik-raqam">02</span>
+                <div>
+                  <h4>Tezkor yetkazib berish</h4>
+                  <p>Buyurtmangiz shahar bo'ylab 2 soat ichida, viloyatlarga esa 1 kun ichida yetkaziladi.</p>
+                </div>
+              </div>
+
+              <div class="afzallik-elementi">
+                <span class="afzallik-raqam">03</span>
+                <div>
+                  <h4>Bepul texnik yordam</h4>
+                  <p>Eski telefondan ma'lumotlarni ko'chirish va hisoblarni sozlash mutlaqo bepul.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mijozlar-fikri bolim-oraligi">
+      <div class="asosiy-konteyner">
+        <div class="bolim-sarlavha-qismi">
+          <div>
+            <p class="bolim-kichik-sarlavha">SHARHLAR</p>
+            <h2 class="bolim-asosiy-sarlavha">Mijozlar fikrlari</h2>
+          </div>
+        </div>
+
+        <div class="fikrlar-tarmogi">
+          <div class="fikr-kartasi">
+            <div class="yulduzlar">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="fikr-matni">
+              iPhone 17 Pro Max buyurtma qildim. Bir yarim soatda olib kelishdi, qutisi zavod plombasida ekan. Barcha ma'lumotlarimni o'tkazib berishdi.
+            </p>
+            <div class="mijoz-malumoti">
+              <strong>Sardor Alimov</strong>
+              <span>Toshkent</span>
+            </div>
+          </div>
+
+          <div class="fikr-kartasi">
+            <div class="yulduzlar">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="fikr-matni">
+              Oilamiz uchun doim shu yerdan telefon va AirPods olamiz. Narxlari aniq, ortiqcha to'lovlar yo'q, xizmat ko'rsatish madaniyati yoqdi.
+            </p>
+            <div class="mijoz-malumoti">
+              <strong>Madina Karimova</strong>
+              <span>Samarqand</span>
+            </div>
+          </div>
+
+          <div class="fikr-kartasi">
+            <div class="yulduzlar">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="fikr-matni">
+              Samsung Galaxy S25 Ultra va original 35W quvvatlagich xarid qildim. Ertasi kuni viloyatga butun va xavfsiz yetib keldi. Rahmat.
+            </p>
+            <div class="mijoz-malumoti">
+              <strong>Jahongir Rahimov</strong>
+              <span>Namangan</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aloqa-bolimi bolim-oraligi" id="aloqa">
+      <div class="asosiy-konteyner">
+        <div class="aloqa-tarmoq">
+          <div class="aloqa-malumotlari">
+            <p class="bolim-kichik-sarlavha">ALOQA</p>
+            <h2 class="bolim-asosiy-sarlavha">Biz bilan bog'laning</h2>
+            <p class="aloqa-tavsif">
+              Mahsulotlar mavjudligi, narxlar yoki yetkazib berish shartlari bo'yicha savollaringiz bo'lsa, murojaat qiling.
+            </p>
+
+            <div class="aloqa-kanallari">
+              <a href="tel:+998901234567" class="aloqa-karta">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                  <span>Telefon</span>
+                  <strong>+998 90 123 45 67</strong>
+                </div>
+              </a>
+
+              <a href="https://t.me/applemax_uz" target="_blank" rel="noopener" class="aloqa-karta">
+                <i class="fa-brands fa-telegram"></i>
+                <div>
+                  <span>Telegram</span>
+                  <strong>@applemax_uz</strong>
+                </div>
+              </a>
+
+              <a href="https://instagram.com/applemax.uz" target="_blank" rel="noopener" class="aloqa-karta">
+                <i class="fa-brands fa-instagram"></i>
+                <div>
+                  <span>Instagram</span>
+                  <strong>@applemax.uz</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="aloqa-formasi" id="aloqaFormasi">
+            <h3>Xabar qoldirish</h3>
+            <div class="forma-guruhi">
+              <label for="mijozIsmi">Ismingiz</label>
+              <input type="text" id="mijozIsmi" required placeholder="Ismingizni yozing">
+            </div>
+            <div class="forma-guruhi">
+              <label for="mijozTelefoni">Telefon raqam</label>
+              <input type="number" id="mijozTelefoni" required placeholder="+998 90 000 00 00">
+            </div>
+            <div class="forma-guruhi">
+              <label for="mijozXabari">Xabar matni</label>
+              <textarea id="mijozXabari" rows="4" required placeholder="Savolingiz yoki buyurtmangiz haqida yozing"></textarea>
+            </div>
+            <button type="submit" class="asosiy-tugma toliq-kenglik">Yuborish</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pastki-qism">
+    <div class="asosiy-konteyner">
+      <div class="pastki-tarmoq">
+        <div class="pastki-brend">
+          <a href="#bosh-sahifa" class="brend-logotipi">
+            <i class="fa-brands fa-apple"></i>
+            <span>APPLE MAX</span>
+          </a>
+          <p>Original smartfonlar va aksessuarlar do'koni. Toshkent sh., Amir Temur shoh ko'chasi, 45.</p>
+          <div class="ijtimoiy-tarmoqlar">
+            <a href="https://t.me/applemax_uz" target="_blank" rel="noopener" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="https://instagram.com/applemax.uz" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="pastki-ustun">
+          <h4>Katalog</h4>
+          <ul>
+            <li><a href="#telefonlar">Smartfonlar</a></li>
+            <li><a href="#maxsus-takliflar">Maxsus takliflar</a></li>
+            <li><a href="#aksessuarlar">Aksessuarlar</a></li>
+          </ul>
+        </div>
+
+        <div class="pastki-ustun">
+          <h4>Ma'lumot</h4>
+          <ul>
+            <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+            <li><a href="#biz-haqimizda">Kafolat va xizmat</a></li>
+            <li><a href="#aloqa">Aloqa</a></li>
+          </ul>
+        </div>
+
+        <div class="pastki-ustun">
+          <h4>Ish tartibi</h4>
+          <ul>
+            <li>Dushanba – Shanba: 09:00 – 21:00</li>
+            <li>Yakshanba: 10:00 – 19:00</li>
+            <li>+998 90 123 45 67</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mualliflik-huquqi">
+        <p>© 2026 APPLE MAX. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="savat-parda" id="savatParda"></div>
+  <aside class="yon-savat" id="yonSavat">
+    <div class="savat-sarlavha">
+      <h3>Savat</h3>
+      <button class="yopish-tugmasi" id="savatYopishTugmasi" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="savat-royxati" id="savatRoyxati"></div>
+
+    <div class="savat-pastki">
+      <div class="jami-qator">
+        <span>Jami:</span>
+        <strong id="jamiSumma">0 so'm</strong>
+      </div>
+      <button class="asosiy-tugma toliq-kenglik" id="buyurtmaRasmiylashtirish">Buyurtma berish</button>
+    </div>
+  </aside>
+
+  <div class="modal-parda" id="mahsulotModalParda">
+    <div class="mahsulot-modali" id="mahsulotModali">
+      <button class="yopish-tugmasi modal-yopish" id="modalYopishTugmasi" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-ichki" id="modalIchki"></div>
+    </div>
+  </div>
+
+  <div class="bildirishnoma-qutisi" id="bildirishnomaQutisi"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
